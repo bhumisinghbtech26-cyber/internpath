@@ -60,3 +60,7 @@ The app is served at `http://localhost:8080`. Without the two publishable Supaba
 ## Frontend and motion skills
 
 The Taste and GSAP skills are agent guidance rather than UI components. The app uses their guidance in its design and in the sequenced entrance, listing transitions, fit-detail transitions, and animated score ring. `skills-lock.json` records the source repositories and revisions used during development. The skill instruction files are not required at runtime.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
