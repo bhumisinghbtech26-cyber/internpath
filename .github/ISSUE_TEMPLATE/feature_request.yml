@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest a student-focused improvement.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Student problem
+      description: What task or decision should become easier?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Data or privacy considerations
+      description: Note any third-party data, student data, or verification requirements.
+    validations:
+      required: false

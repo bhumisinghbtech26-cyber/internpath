@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f5f6f1"/>
+  <circle cx="1010" cy="118" r="214" fill="#e6efcf"/>
+  <rect x="84" y="74" width="52" height="52" rx="16" fill="#20332d"/>
+  <path d="M98 92h24M98 104h24M98 116h16" stroke="#d7ff53" stroke-width="4" stroke-linecap="round"/>
+  <text x="154" y="111" font-family="DM Sans, sans-serif" font-size="30" font-weight="600" fill="#20332d">InternPath</text>
+  <text x="84" y="280" font-family="Sora, sans-serif" font-size="68" font-weight="600" letter-spacing="-3" fill="#20332d">Internships for</text>
+  <text x="84" y="360" font-family="Sora, sans-serif" font-size="68" font-weight="600" letter-spacing="-3" fill="#20332d">college beginners</text>
+  <text x="84" y="426" font-family="DM Sans, sans-serif" font-size="27" fill="#66736d">Search by beginner fit, skills, stipend, and work mode.</text>
+  <rect x="84" y="486" width="292" height="64" rx="18" fill="#d7ff53"/>
+  <text x="112" y="527" font-family="DM Sans, sans-serif" font-size="21" font-weight="600" fill="#20332d">Find a place to start</text>
+</svg>

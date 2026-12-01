@@ -1,0 +1,27 @@
+# Dependencies and build output
+**/node_modules/
+**/dist/
+coverage/
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Local agent instructions and generated skill checkouts
+/.agents/
+/.taste-skill/
+
+# Local work products
+/work/
+/outputs/
+
+# Python tooling
+__pycache__/
+.venv/
+
+# Operating system/editor files
+.DS_Store
+Thumbs.db
+.vscode/
